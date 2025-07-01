@@ -23,7 +23,7 @@ A nodejs application to store and retrive driver location data. This service use
 
 1. Clone the project to your machine
     ```bash
-    git clone git@github.com:nizamSaidin/driver-location-service.git
+    git clone git@github.com:NizamSaidin/drivers-location-service.git
     ``` 
 
 2. Run `npm install` to get all packages
